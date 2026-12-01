@@ -1,10 +1,10 @@
 # Handstand Pro
 
-> iPhone app that teaches the handstand to adults, from the first wall drills to a freestanding hold. A two-minute level test places you, then the app gives you a guided session of 15 to 20 minutes: it picks the drills, counts the seconds and the sets, speaks the cues out loud while you are upside down, and moves you on when you pass the skill check.
+> App for iPhone and Android that teaches the handstand to adults, from the first wall drills to a freestanding hold. A two-minute level test places you, then the app gives you a guided session of 15 to 20 minutes: it picks the drills, counts the seconds and the sets, speaks the cues out loud while you are upside down, and moves you on when you pass the skill check.
 
 Made by Stéphane Perrin, who did about six years of club gymnastics as a child without ever holding a long handstand, held a full 1 min, feet together, on 15 February 2023, and has trained daily since June 2026.
 
-iPhone only. Interface in English, French, Spanish and Brazilian Portuguese. Subscription with a free trial, or a one-time lifetime purchase. Prices are set per App Store country; the figures below are the ones each landing page shows.
+iPhone and Android. Interface in English, French, Spanish and Brazilian Portuguese. Subscription with a free trial, or a one-time lifetime purchase. Prices are set per store country; the figures below are the App Store ones each landing page shows. On Google Play, launch prices are 30% lower until December 31, 2026.
 
 ## Landing pages and prices
 

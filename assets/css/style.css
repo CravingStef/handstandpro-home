@@ -299,6 +299,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .btn-badge img { display: block; height: 54px; width: auto; }
 .btn-badge:hover { filter: brightness(1.12); transform: translateY(-1px); }
+/* Les deux badges côte à côte (hero et final), depuis le 2026-12-01. Google
+   demande le sien au moins aussi grand que celui d'Apple : même hauteur.
+   Sur un téléphone étroit, ils passent l'un sous l'autre. */
+.badges { display: inline-flex; flex-wrap: wrap; gap: 12px; justify-content: inherit; }
+.final .badges { justify-content: center; }
 .header-badge img { height: 38px; }
 @media (max-width: 480px) { .header-badge img { height: 34px; } }
 
