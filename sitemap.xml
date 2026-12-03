@@ -4,11 +4,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://handstandpro.app/fr/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://handstandpro.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://handstandpro.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://handstandpro.app/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://handstandpro.app/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://handstandpro.app/en/"/>
     <image:image><image:loc>https://handstandpro.app/assets/img/ecran-accueil.webp</image:loc></image:image>
     <image:image><image:loc>https://handstandpro.app/assets/img/ecran-parcours.webp</image:loc></image:image>
@@ -17,11 +18,12 @@
   </url>
   <url>
     <loc>https://handstandpro.app/en/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://handstandpro.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://handstandpro.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://handstandpro.app/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://handstandpro.app/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://handstandpro.app/en/"/>
     <image:image><image:loc>https://handstandpro.app/assets/img/screen-home.webp</image:loc></image:image>
     <image:image><image:loc>https://handstandpro.app/assets/img/screen-path.webp</image:loc></image:image>
@@ -30,11 +32,12 @@
   </url>
   <url>
     <loc>https://handstandpro.app/es/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://handstandpro.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://handstandpro.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://handstandpro.app/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://handstandpro.app/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://handstandpro.app/en/"/>
     <image:image><image:loc>https://handstandpro.app/assets/img/pantalla-inicio.webp</image:loc></image:image>
     <image:image><image:loc>https://handstandpro.app/assets/img/pantalla-camino.webp</image:loc></image:image>
@@ -43,15 +46,30 @@
   </url>
   <url>
     <loc>https://handstandpro.app/pt/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://handstandpro.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://handstandpro.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://handstandpro.app/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://handstandpro.app/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://handstandpro.app/en/"/>
     <image:image><image:loc>https://handstandpro.app/assets/img/tela-inicio.webp</image:loc></image:image>
     <image:image><image:loc>https://handstandpro.app/assets/img/tela-caminho.webp</image:loc></image:image>
     <image:image><image:loc>https://handstandpro.app/assets/img/tela-sessao.webp</image:loc></image:image>
     <image:image><image:loc>https://handstandpro.app/assets/img/tela-exercicio.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://handstandpro.app/de/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://handstandpro.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://handstandpro.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://handstandpro.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://handstandpro.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://handstandpro.app/en/"/>
+    <image:image><image:loc>https://handstandpro.app/assets/img/screen-home.webp</image:loc></image:image>
+    <image:image><image:loc>https://handstandpro.app/assets/img/screen-path.webp</image:loc></image:image>
+    <image:image><image:loc>https://handstandpro.app/assets/img/screen-session.webp</image:loc></image:image>
+    <image:image><image:loc>https://handstandpro.app/assets/img/screen-drill.webp</image:loc></image:image>
   </url>
 </urlset>
