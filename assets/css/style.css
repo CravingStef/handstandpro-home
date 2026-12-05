@@ -161,7 +161,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   gap: 9px;
   margin-right: auto;
 }
-.brand img { border-radius: 8px; display: block; flex: none; }
+.brand img { display: block; flex: none; }
 /* Sous 460 px, le mot-symbole seul : la rangée logo + nom + bouton + langue
    dépassait la largeur de l'écran, et un dépassement horizontal empêche le
    fond de l'en-tête collant de couvrir toute la page. Vérifié à 375 px. */
