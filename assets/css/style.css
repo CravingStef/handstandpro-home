@@ -176,8 +176,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
    menu espagnol (le plus long) débordait de l'écran jusqu'à 830 px, et
    « Guía para principiantes » passait sur deux lignes jusqu'à 900 px. Sans
    coupure des libellés, l'espagnol demande 900 px ; 920 garde une marge.
-   Mesuré dans les quatre langues. */
-@media (max-width: 920px) { .site-nav { display: none; } }
+   Mesuré dans les quatre langues.
+   1010 px depuis le 2027-01-02 : l'entrée « Apple Watch » du menu français
+   débordait jusqu'à 1000 px. */
+@media (max-width: 1010px) { .site-nav { display: none; } }
 
 /* Sélecteur de langue en <details>, sans une ligne de JavaScript. */
 .langs { position: relative; }
@@ -230,11 +232,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .langs nav a:hover { color: var(--ink); background: var(--glass-strong); }
 
-/* Menu replié, ajouté le 2026-10-24 : sous 920 px la barre de navigation
+/* Menu replié, ajouté le 2026-10-24 : sous 1010 px la barre de navigation
    disparaît, ce bouton la remplace. Zone tactile de 44 points, la taille
    minimale recommandée par Apple. Même mécanique que le sélecteur de langue. */
 .menu { position: relative; display: none; }
-@media (max-width: 920px) { .menu { display: block; } }
+@media (max-width: 1010px) { .menu { display: block; } }
 .menu summary {
   list-style: none;
   cursor: pointer;
@@ -792,6 +794,95 @@ a:hover { text-decoration-color: currentColor; }
 .signup-msg { margin: 14px 0 0; font-size: 16px; font-weight: 500; }
 .signup-msg[data-state="ok"] { color: var(--ink); }
 .signup-msg[data-state="ko"] { color: var(--link); }
+
+/* ---- Page Apple Watch ---- */
+/* La montre, en CSS comme le téléphone : aucune bitmap. L'écran garde le
+   rapport des captures de la montre de l'auteur, 416 × 496 (208 × 248 pt), et
+   tout ce qu'il contient se mesure en cqw : 1 pt de l'app = 0,48 cqw. */
+.h1-watch { font-size: clamp(31px, 5.2vw, 50px); }
+.watch { position: relative; width: 100%; max-width: 218px; margin: 0 auto; padding: 46px 0; }
+.watch-lg { max-width: 300px; padding: 64px 0; }
+/* Le bracelet, au-dessus et au-dessous du boîtier. */
+.watch::before, .watch::after {
+  content: "";
+  position: absolute;
+  left: 17%; right: 17%;
+  height: 84px;
+  background: linear-gradient(90deg, #4a4460, #6d6685 30%, #6d6685 70%, #4a4460);
+}
+.watch::before { top: 0; border-radius: 16px 16px 0 0;
+  -webkit-mask: linear-gradient(transparent, #000 70%); mask: linear-gradient(transparent, #000 70%); }
+.watch::after { bottom: 0; border-radius: 0 0 16px 16px;
+  -webkit-mask: linear-gradient(#000 30%, transparent); mask: linear-gradient(#000 30%, transparent); }
+.watch-case {
+  position: relative;
+  z-index: 1;
+  padding: 5.5%;
+  border-radius: 25% / 21.5%;
+  background: linear-gradient(145deg, #d9d7df, #8f8c9a 40%, #c9c7d1);
+  box-shadow: var(--shadow);
+}
+/* La couronne. */
+.watch-case::after {
+  content: "";
+  position: absolute;
+  right: -3.4%; top: 25%;
+  width: 4%; height: 15%;
+  border-radius: 0 5px 5px 0;
+  background: linear-gradient(#b9b7c2, #7d7a88);
+}
+.watch-screen {
+  position: relative;
+  aspect-ratio: 416 / 496;
+  border-radius: 21% / 17.6%;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+  container-type: inline-size;
+  font-family: var(--font-ui);
+  text-align: center;
+  line-height: 1.2;
+}
+.watch-screen > span { position: absolute; left: 4%; right: 4%; display: block; }
+.w-time { top: 5.5%; font-size: 7.6cqw; font-weight: 500; }
+.w-page { top: 17%; font-size: 6.4cqw; font-weight: 600; text-transform: uppercase; color: #f4795b; }
+.w-record { top: 33%; }
+.w-record b { display: block; font-family: var(--font-display); font-weight: 600; font-size: 19cqw; line-height: 1.15; }
+.w-record i { font-style: normal; font-size: 9cqw; margin-left: 1cqw; }
+.w-record small { font-size: 6.6cqw; color: rgba(255, 255, 255, .62); }
+.w-drill { top: 16.5%; font-family: var(--font-display); font-weight: 700; font-size: 6.4cqw; line-height: 1.22; }
+.w-line { top: 31%; font-size: 5.9cqw; font-weight: 600; text-transform: uppercase; color: #f4795b; }
+.w-figure { top: 39%; font-family: var(--font-display); font-weight: 600; font-size: 20cqw; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.w-caption { top: 60%; font-size: 6.3cqw; font-weight: 500; color: rgba(255, 255, 255, .62); }
+.watch-screen > .w-controls { bottom: 7.5%; left: 5%; right: 5%; display: flex; gap: 3%; align-items: center; }
+.w-btn {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  height: 20cqw;
+  border-radius: 999px;
+  font-size: 8cqw;
+  font-weight: 600;
+  background: linear-gradient(120deg, #f4795b, #e0319b 52%, #8a48e0);
+}
+.w-retry { flex: none; display: grid; place-items: center; width: 19cqw; height: 19cqw; border-radius: 50%; background: rgba(255, 255, 255, .15); }
+.watch-stage { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.watch-replay { font: 600 15px/1.2 var(--font-ui); min-height: 44px; cursor: pointer; }
+.watch-replay[hidden] { display: none; }
+.watch-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 48px); margin-top: 20px; }
+.watch-step .watch { margin-bottom: 14px; }
+@media (max-width: 800px) {
+  .watch-steps { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+}
+.proof-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: clamp(28px, 4vw, 52px); align-items: center; }
+@media (max-width: 860px) { .proof-grid { grid-template-columns: minmax(0, 1fr); } }
+.holds { width: 100%; border-collapse: collapse; font-size: 16px; font-variant-numeric: tabular-nums; }
+.holds caption { caption-side: bottom; text-align: left; font-size: 14px; color: var(--ink-3); padding-top: 12px; }
+.holds th, .holds td { padding: 14px 8px; border-bottom: 1px solid var(--edge); text-align: right; color: var(--ink-2); font-weight: 500; }
+.holds thead th { color: var(--ink-3); font-size: 14px; padding-top: 0; }
+.holds th[scope="row"] { text-align: left; padding-left: 0; line-height: 1.3; }
+.holds .is-us th, .holds .is-us td { color: var(--ink); font-weight: 700; }
+.prose > * { max-width: 680px; }
 
 /* ---- Pied de page ---- */
 .site-footer {
